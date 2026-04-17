@@ -1,0 +1,8 @@
+{% extends 'base/base.html' %}
+{% block content %}
+<h2>создать заказ</h2>
+<form  method="post"></form>
+{% csrf_token %}
+{{form.as_p}}
+<button type="submit">сохранить</button>
+{% endblock %}
